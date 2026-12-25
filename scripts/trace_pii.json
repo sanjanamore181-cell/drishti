@@ -1,0 +1,8 @@
+﻿{
+  "conversation_id": "conv_pii",
+  "status": "unknown",
+  "started_at": "2026-12-24T11:00:00Z",
+  "spans": [
+    {"id":"p1","parent":null,"type":"tool","name":"lookup_order","status":"ok","duration_ms":1000,"started_at":"2026-12-24T11:00:00Z","attributes":{"tool_name":"lookup_order","tool_result":{"customer_email":"test@example.com","phone":"9876543210","order_id":"ORD-5678"}}}
+  ]
+}

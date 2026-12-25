@@ -1,0 +1,8 @@
+﻿{
+  "conversation_id": "conv_unknown",
+  "status": "unknown",
+  "started_at": "2026-12-24T12:00:00Z",
+  "spans": [
+    {"id":"u1","parent":null,"type":"tool","name":"lookup_order","status":"unknown","duration_ms":null,"attributes":{}}
+  ]
+}

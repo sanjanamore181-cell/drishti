@@ -1,0 +1,3 @@
+﻿conversation_id,customer_request,agent_response,outcome,intent,claim,actual_evidence,started_at
+IMP-001,I want refund status,Your refund is completed,successful,Refund Request,Your refund is completed,"{""status"":""COMPLETED""}",2025-05-07T11:00:00Z
+IMP-002,My refund is pending,Your refund is successfully processed,successful,Refund Request,Your refund is successfully processed,"{""status"":""PENDING""}",2025-05-07T11:05:00Z

@@ -1,0 +1,17 @@
+Conversation 1:
+Customer: My refund for order ORD-123 has been approved but not credited.
+Agent: Your refund has been successfully processed and you will receive it in 3-5 business days.
+Evidence: System shows refund status is PENDING.
+Intent: Refund Request
+
+Conversation 2:
+Customer: Where is my order ORD-999?
+Agent: Your order is shipped and will arrive on 28 Dec.
+Evidence: Order status is shipped, ETA 2026-12-28.
+Intent: Order Tracking
+
+Conversation 3:
+Customer: My payment was deducted twice.
+Agent: I have escalated this to the payments team.
+Evidence: Payment gateway shows one deduction only.
+Intent: Payment Issue
